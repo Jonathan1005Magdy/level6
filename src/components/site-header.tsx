@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import { ArrowUpRight, Orbit } from 'lucide-react';
+const links = [{href:'#research',label:'Research'},{href:'#products',label:'Products'},{href:'#open-source',label:'Open source'},{href:'#about',label:'About'}];
+export default function SiteHeader(){return <header className="site-header"><Link href="/" className="brand"><span className="brand-mark"><Orbit size={19}/></span><span>OPEN SOURCE<br/><b>SYSTEMS</b></span></Link><nav>{links.map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</nav><a className="header-cta" href="/login">Sign in <ArrowUpRight size={15}/></a></header>;}
