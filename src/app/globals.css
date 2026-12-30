@@ -65,3 +65,8 @@
 .research-page .footer{padding-top:35px}
 @media(max-width:760px){.research-hero-grid,.research-method-inner{grid-template-columns:1fr;gap:35px}.research-hero{padding-top:75px}.research-stats>div{padding-right:18px;margin-right:18px}.research-section-head{display:block}.research-section-head>p{margin:20px 0 0}.research-grid{grid-template-columns:1fr}.research-method-inner{padding-block:65px}}
 @media(max-width:480px){.research-stats{justify-content:space-between}.research-stats>div{padding-right:10px;margin-right:10px}.research-stats b{font-size:18px}.research-stats span{font-size:7px}.research-card{padding:20px}.research-sources{grid-template-columns:1fr}}
+
+.research-verification{display:grid;grid-template-columns:190px 1fr;gap:20px;margin-top:22px;padding:17px 20px;border:1px solid rgba(239,190,112,.24);background:rgba(239,190,112,.045)}
+.research-verification b{font:9px 'DM Mono';letter-spacing:.1em;color:#d9b77d}
+.research-verification span{font-size:11px;line-height:1.75;color:#aab4c8}
+@media(max-width:650px){.research-verification{grid-template-columns:1fr;gap:8px}}
