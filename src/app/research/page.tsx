@@ -29,7 +29,7 @@ const reports = [
     themes:['Speech & media generation','Computer use','Inference efficiency','Open model ecosystem'],
     highlights:[['JAN','MiniMax Speech 2.8 focuses on natural synthetic speech'],['JUN','MiniMax M3 combines coding, multimodal input, and computer use'],['JUL–AUG','MiniMax H3 launches and is open-sourced'],['OCT','M3.1 Flash emphasizes faster agentic inference'],['DEC','M4 is featured as the latest flagship on the research site']],
     sources:[['Research blog','https://www.minimax.io/blog'],['News','https://www.minimax.io/news'],['MiniMax M3','https://www.minimax.io/blog/minimax-m3'],['MiniMax M4','https://www.minimax.io/blog/m4']]
-  }
+  },
   {
     slug:'google-deepmind', name:'Google · DeepMind', category:'FRONTIER LAB', title:'The transition to agentic Gemini', date:'2026 YEAR IN REVIEW · USER-SUPPLIED',
     summary:'A supplied recap describing Google’s shift toward agentic Gemini workflows across models, Workspace, Android, creative tools, robotics, and AI infrastructure. All named releases and dates require primary-source verification.',
