@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import SiteHeader from '@/components/site-header';
 import { ArrowUpRight, BookOpen, CalendarDays, Microscope, Sparkles } from 'lucide-react';
 
@@ -29,7 +30,28 @@ const reports = [
     themes:['Speech & media generation','Computer use','Inference efficiency','Open model ecosystem'],
     highlights:[['JAN','MiniMax Speech 2.8 focuses on natural synthetic speech'],['JUN','MiniMax M3 combines coding, multimodal input, and computer use'],['JUL–AUG','MiniMax H3 launches and is open-sourced'],['OCT','M3.1 Flash emphasizes faster agentic inference'],['DEC','M4 is featured as the latest flagship on the research site']],
     sources:[['Research blog','https://www.minimax.io/blog'],['News','https://www.minimax.io/news'],['MiniMax M3','https://www.minimax.io/blog/minimax-m3'],['MiniMax M4','https://www.minimax.io/blog/m4']]
-  }
+  },
+  {
+    slug:'google-deepmind', name:'Google · DeepMind', category:'FRONTIER LAB', title:'The transition to agentic Gemini', date:'2026 YEAR IN REVIEW · USER-SUPPLIED',
+    summary:'A supplied recap describing Google’s shift toward agentic Gemini workflows across models, Workspace, Android, creative tools, robotics, and AI infrastructure. All named releases and dates require primary-source verification.',
+    themes:['Gemini agents','Open models & TPUs','Multimodal systems','Robotics & products'],
+    highlights:[['JAN–MAR','Gemini integrations across Gmail, Chrome, Maps, and Workspace; Project Genie and Stitch'],['APR','Gemma 4, eighth-generation TPUs, and Cloud Next announcements'],['MAY–JUN','I/O announcements, Gemini Omni claims, Android 17, and developer model releases'],['JUL–AUG','Flash model claims, robotics, FireSat, Pixel, travel, and transcription'],['SEP–OCT','Gemini Argon and 3.8 family claims; Suncatcher, Carbon, and EmbeddingGemma 2'],['NOV–DEC','Gemini 4 family and late-year model claims; requires careful source validation']],
+    sources:[['Google Blog','https://blog.google/'],['Google DeepMind','https://deepmind.google/'],['Google AI','https://ai.google/']]
+  },
+  {
+    slug:'openai', name:'OpenAI', category:'FRONTIER LAB', title:'From models to systems that do work', date:'2026 YEAR IN REVIEW · USER-SUPPLIED',
+    summary:'A supplied recap covering GPT model generations, Codex, computer use, multimodal experiences, developer infrastructure, and agent platforms. Treat model names, dates, and product availability as unverified until checked against official release records.',
+    themes:['GPT model generations','Codex & computer use','Realtime multimodality','Agent developer platform'],
+    highlights:[['JAN–MAR','Healthcare, Codex desktop, GPT-5.3-Codex, and GPT-5.4 claims'],['APR–JUN','GPT-5.5, GPT Image 2, Realtime 2, MCP connectivity, and API expansion claims'],['JUL–AUG','Tool orchestration, Realtime updates, cybersecurity programs, and API infrastructure'],['SEP–OCT','GPT-6 family and DevDay announcements; verify model naming and release status'],['NOV–DEC','GPT-6.2/6.3, image updates, live video, Skydive, and research program claims']],
+    sources:[['OpenAI Newsroom','https://openai.com/news/'],['Product Releases','https://openai.com/news/product-releases/'],['Research Releases','https://openai.com/research/index/release/'],['Model Release Notes','https://help.openai.com/en/articles/9624314-model-release-notes'],['API Changelog','https://developers.openai.com/api/docs/changelog']]
+  },
+  {
+    slug:'anthropic', name:'Anthropic · Claude', category:'FRONTIER LAB', title:'Claude moves toward agents and enterprise work', date:'2026 YEAR IN REVIEW · USER-SUPPLIED',
+    summary:'A supplied recap of Claude model releases, Cowork, MCP-connected apps, managed agents, enterprise workflows, and restricted cybersecurity research. Several model names and events rely on secondary trackers and need confirmation.',
+    themes:['Claude model family','Cowork & Claude Code','Managed agents','Enterprise & security'],
+    highlights:[['JAN–MAR','Interactive apps, Cowork preview, Opus and Sonnet releases, Memory, and Skills claims'],['APR–JUN','Mythos Preview, Managed Agents, and Fable/Mythos access claims; verify against official statements'],['JUL–SEP','Unverified Opus 5 and 5.1 family claims; reported product consolidation and workspace tools'],['OCT–NOV','API versioning, Fable/Mythos 5.2, Sheets, Whiteboards, and Claude Data claims'],['DEC','Async tools, Claude Science, and Opus/Sonnet 5.6 claims']],
+    sources:[['Anthropic Newsroom','https://www.anthropic.com/news'],['Anthropic Research','https://www.anthropic.com/research'],['Claude Docs','https://docs.anthropic.com/']]
+  },
 ];
 
 export default function ResearchPage(){
@@ -42,13 +64,14 @@ export default function ResearchPage(){
         <div><h1>Research that<br/><span>moves the field.</span></h1><p className="hero-lede">Independent investigations into models, methods, and systems — translated into evidence, engineering insight, and practical decisions.</p></div>
         <div className="research-hero-note"><Microscope size={22}/><span>RESEARCH DESK<br/><b>2026 / COLLECTION 01</b></span><p>Selected model releases and research milestones, organized by lab and grounded in the official sources listed in each report.</p></div>
       </div>
-      <div className="research-stats"><div><b>04</b><span>RESEARCH REPORTS</span></div><div><b>2026</b><span>YEAR IN REVIEW</span></div><div><b>OPEN</b><span>SOURCE-LED RESEARCH</span></div></div>
+      <div className="research-stats"><div><b>07</b><span>RESEARCH REPORTS</span></div><div><b>2026</b><span>YEAR IN REVIEW</span></div><div><b>OPEN</b><span>SOURCE-LED RESEARCH</span></div></div>
+      <div className="research-verification"><b>RESEARCH INTEGRITY NOTE</b><span>New Google, OpenAI, and Anthropic collections are based on supplied drafts. Their release names, dates, and availability claims are marked for verification against primary sources before being treated as confirmed facts.</span></div>
     </section>
     <section className="research-library wrap">
-      <div className="research-section-head"><div><div className="section-kicker">01 — LATEST RESEARCH</div><h2>Model landscape<br/><em>year in review.</em></h2></div><p>Four curated research briefings tracking the ideas, releases, and infrastructure shaping the current model ecosystem.</p></div>
+      <div className="research-section-head"><div><div className="section-kicker">01 — LATEST RESEARCH</div><h2>Model landscape<br/><em>year in review.</em></h2></div><p>Seven curated research briefings tracking the ideas, releases, and infrastructure shaping the current model ecosystem.</p></div>
       <div className="research-grid">
         {reports.map((report,index)=><article className="research-card" key={report.slug}>
-          <div className="research-card-top"><span>{report.category}</span><span>0{index+1} / 04</span></div>
+          <div className="research-card-top"><span>{report.category}</span><span>0{index+1} / 07</span></div>
           <div className="research-card-icon"><BookOpen size={21}/></div>
           <div className="research-card-date"><CalendarDays size={13}/>{report.date}</div>
           <h3>{report.name}</h3><h4>{report.title}</h4><p>{report.summary}</p>
@@ -58,6 +81,6 @@ export default function ResearchPage(){
       </div>
     </section>
     <section className="research-method"><div className="wrap research-method-inner"><div><div className="section-kicker">02 — HOW WE WORK</div><h2>Signal over<br/><em>speculation.</em></h2></div><div className="research-method-copy"><p>OSS research separates confirmed announcements from interpretation. We prioritize primary sources, preserve uncertainty where dates or technical details are unclear, and focus on what developments mean for builders.</p><div><span><Sparkles size={15}/> PRIMARY SOURCES FIRST</span><span><Sparkles size={15}/> CLEAR VERIFICATION NOTES</span><span><Sparkles size={15}/> ENGINEERING TAKEAWAYS</span></div></div></div></section>
-    <footer className="footer wrap"><div className="footer-bottom"><span className="footer-brand">OPEN SOURCE SYSTEMS</span><span>Building intelligence into useful software.</span><span>© 2026 OSS</span><a href="/">BACK TO HOME ↑</a></div></footer>
+    <footer className="footer wrap"><div className="footer-bottom"><span className="footer-brand">OPEN SOURCE SYSTEMS</span><span>Building intelligence into useful software.</span><span>© 2026 OSS</span><Link href="/">BACK TO HOME ↑</Link></div></footer>
   </main>;
 }
