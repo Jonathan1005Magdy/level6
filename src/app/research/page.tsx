@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import SiteHeader from '@/components/site-header';
 import { ArrowUpRight, BookOpen, CalendarDays, Microscope, Sparkles } from 'lucide-react';
 
@@ -80,6 +81,6 @@ export default function ResearchPage(){
       </div>
     </section>
     <section className="research-method"><div className="wrap research-method-inner"><div><div className="section-kicker">02 — HOW WE WORK</div><h2>Signal over<br/><em>speculation.</em></h2></div><div className="research-method-copy"><p>OSS research separates confirmed announcements from interpretation. We prioritize primary sources, preserve uncertainty where dates or technical details are unclear, and focus on what developments mean for builders.</p><div><span><Sparkles size={15}/> PRIMARY SOURCES FIRST</span><span><Sparkles size={15}/> CLEAR VERIFICATION NOTES</span><span><Sparkles size={15}/> ENGINEERING TAKEAWAYS</span></div></div></div></section>
-    <footer className="footer wrap"><div className="footer-bottom"><span className="footer-brand">OPEN SOURCE SYSTEMS</span><span>Building intelligence into useful software.</span><span>© 2026 OSS</span><a href="/">BACK TO HOME ↑</a></div></footer>
+    <footer className="footer wrap"><div className="footer-bottom"><span className="footer-brand">OPEN SOURCE SYSTEMS</span><span>Building intelligence into useful software.</span><span>© 2026 OSS</span><Link href="/">BACK TO HOME ↑</Link></div></footer>
   </main>;
 }
