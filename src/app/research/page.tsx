@@ -64,6 +64,7 @@ export default function ResearchPage(){
         <div className="research-hero-note"><Microscope size={22}/><span>RESEARCH DESK<br/><b>2026 / COLLECTION 01</b></span><p>Selected model releases and research milestones, organized by lab and grounded in the official sources listed in each report.</p></div>
       </div>
       <div className="research-stats"><div><b>07</b><span>RESEARCH REPORTS</span></div><div><b>2026</b><span>YEAR IN REVIEW</span></div><div><b>OPEN</b><span>SOURCE-LED RESEARCH</span></div></div>
+      <div className="research-verification"><b>RESEARCH INTEGRITY NOTE</b><span>New Google, OpenAI, and Anthropic collections are based on supplied drafts. Their release names, dates, and availability claims are marked for verification against primary sources before being treated as confirmed facts.</span></div>
     </section>
     <section className="research-library wrap">
       <div className="research-section-head"><div><div className="section-kicker">01 — LATEST RESEARCH</div><h2>Model landscape<br/><em>year in review.</em></h2></div><p>Seven curated research briefings tracking the ideas, releases, and infrastructure shaping the current model ecosystem.</p></div>
