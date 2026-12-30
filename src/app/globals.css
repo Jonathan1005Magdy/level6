@@ -70,3 +70,26 @@
 .research-verification b{font:9px 'DM Mono';letter-spacing:.1em;color:#d9b77d}
 .research-verification span{font-size:11px;line-height:1.75;color:#aab4c8}
 @media(max-width:650px){.research-verification{grid-template-columns:1fr;gap:8px}}
+
+/* Individual research report pages */
+.research-read-link{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:12px 14px;border:1px solid rgba(145,161,255,.3);color:#dce5f8;font:10px 'DM Mono',monospace;letter-spacing:.06em;transition:border-color .2s,color .2s}
+.research-read-link:hover,.research-back-link:hover{border-color:var(--mint);color:var(--mint)}
+.research-report{padding-top:54px;padding-bottom:90px}
+.research-back-link{display:inline-flex;align-items:center;gap:9px;margin-bottom:56px;color:#aab5ca;font:10px 'DM Mono',monospace;letter-spacing:.1em}
+.research-report-heading{max-width:850px;padding:36px 0 60px}
+.research-report-heading h1{font-size:clamp(48px,7vw,82px);line-height:1.02;margin:24px 0}
+.research-report-heading h1 span{color:var(--blue)}
+.research-report-summary{max-width:720px;color:#a8b0c4;font-size:17px;line-height:1.85}
+.research-report-section{padding:54px 0;border-top:1px solid var(--line)}
+.research-report-section h2{font-size:clamp(38px,5vw,60px);line-height:1.05;margin:22px 0 34px}
+.research-report-themes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.research-report-themes span{padding:10px 13px;border:1px solid var(--line);color:#aebbd5;font-size:11px}
+.research-report-timeline{max-width:850px;border-top:1px solid var(--line)}
+.research-report-milestone{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.research-report-milestone b{color:var(--mint);font:11px 'DM Mono',monospace}
+.research-report-milestone p{margin:0;color:#c4cce0;font-size:14px;line-height:1.7}
+.research-report-sources>p{max-width:680px;color:#929db2;font-size:13px;line-height:1.8;margin-bottom:28px}
+.research-report-sources .research-sources{max-width:760px}
+.research-report-footer{display:flex;justify-content:space-between;gap:20px;padding-top:24px;border-top:1px solid var(--line);color:#78849d;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.research-report-footer a{display:inline-flex;align-items:center;gap:8px;color:#d7e0f6}
+@media(max-width:620px){.research-report{padding-top:35px}.research-back-link{margin-bottom:38px}.research-report-heading{padding:24px 0 42px}.research-report-heading h1{font-size:48px}.research-report-milestone{grid-template-columns:72px 1fr;gap:12px}.research-report-footer{flex-direction:column}}
